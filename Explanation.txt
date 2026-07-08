@@ -1,0 +1,58 @@
+# Mini Real-Time Discussion Application
+
+Cette application est une plateforme de discussion en temps réel complète (Full-Stack), développée avec **React** pour le frontend, **Node.js/Express** pour le backend, et **Socket.IO** pour la communication bidirectionnelle en temps réel.
+
+## 🚀 Fonctionnalités Réalisées
+
+1. **Inscription Sécurisée** : Les utilisateurs peuvent créer un compte. Les mots de passe sont hachés de manière sécurisée côté serveur à l'aide de **bcryptjs**.
+2. **Authentification JWT** : Connexion utilisateur avec génération de jetons d'accès **JSON Web Tokens (JWT)**.
+3. **Accès Sécurisé à la Discussion** : Seuls les utilisateurs authentifiés peuvent rejoindre le salon de discussion et récupérer l'historique des messages.
+4. **Utilisateurs Connectés en Temps Réel** : Un volet latéral affiche en direct la liste des membres connectés avec un indicateur lumineux pulsant.
+5. **Messagerie Instantanée** : Échange instantané de messages sans rafraîchissement de la page grâce à **Socket.IO**.
+6. **Persistance des Données (Simulateur MongoDB)** : Tous les comptes d'utilisateurs et l'historique des messages sont persistés de manière fiable dans un fichier local de base de données JSON (`database.json`) avec une structure et des requêtes similaires à MongoDB/Mongoose.
+7. **Indicateur de Saisie** : Affiche un indicateur dynamique "X est en train d'écrire..." lorsque d'autres utilisateurs saisissent un message.
+8. **Gestion Multi-utilisateurs** : Gère plusieurs connexions simultanées de navigateurs différents avec synchronisation instantanée.
+9. **Déconnexion** : Les utilisateurs peuvent se déconnecter de manière sécurisée, ce qui met instantanément à jour la liste des utilisateurs en ligne pour tous les autres participants.
+
+---
+
+## 🛠️ Stack Technologique
+
+### Backend
+- **Node.js** & **Express.js** : Serveur HTTP et gestion des API REST d'authentification.
+- **Socket.IO** : Gestion des connexions Websocket pour les flux d'événements en temps réel.
+- **bcryptjs** : Hachage sécurisé des mots de passe.
+- **jsonwebtoken (JWT)** : Authentification basée sur les jetons.
+- **JSON Local DB Engine** : Système de persistance de type MongoDB pour les utilisateurs et messages.
+
+### Frontend
+- **React 19** & **TypeScript** : Interface utilisateur réactive et typée.
+- **Vite** : Outil de construction et de développement rapide.
+- **Socket.IO Client** : Connexion WebSocket côté client.
+- **React Router Dom** : Routage applicatif client-side.
+- **Tailwind CSS** : Stylisation moderne et responsive de l'interface.
+- **Lucide Icons** : Pack d'icônes vectorielles épurées.
+
+---
+
+## 💻 Instructions de Lancement
+
+### 1. Installation des dépendances
+Pour installer les packages nécessaires au projet, lancez :
+```bash
+npm install
+```
+
+### 2. Lancement en Mode Développement
+Pour lancer l'application en mode développement (serveur Express + Vite sur le port 3000) :
+```bash
+npm run dev
+```
+Ouvrez ensuite votre navigateur sur `http://localhost:3000`.
+
+### 3. Build & Lancement en Production
+Pour compiler les fichiers statiques du client et assembler le serveur backend pour la production :
+```bash
+npm run build
+npm start
+```

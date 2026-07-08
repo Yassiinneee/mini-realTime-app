@@ -1,0 +1,6 @@
+{
+  "name": "Mini Real-Time Discussion Application",
+  "description": "A secure, fully functional real-time discussion application featuring user registration, bcrypt hashing, JWT authentication, active online user tracking, and messages persisted in a MongoDB-style JSON database, with instant Socket.IO communication and a polished user interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
